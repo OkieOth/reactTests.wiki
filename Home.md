@@ -29,4 +29,6 @@ Setup react environment
 
 Useful tutorials
 -----------------
+* [Installation](https://facebook.github.io/react/docs/installation.html)
+* [React with Webpack (German stuff)](http://reactjs.de/posts/react-anwendungen-mit-webpack-entwickeln)
 
