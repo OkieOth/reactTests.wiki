@@ -8,7 +8,7 @@ cd reactauth/
 # first start ...
 # npm start
 # project spezific installation of webpack
-npm install --save-dev webpack
+#npm install --save-dev webpack # not needed any longer is part of create-react-app
 
 # prepare the program
 vim public/index.html
