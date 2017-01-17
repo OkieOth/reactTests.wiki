@@ -17,5 +17,5 @@ npm run build:prod
 # Run webpack-dev-server
 ```bash
 npm run devserver
-# open in browser URL http://localhost:
+# open in browser URL http://localhost:8080/webpack-dev-server/
 ```
