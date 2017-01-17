@@ -7,7 +7,7 @@
  npm install --save-dev webpack babel-loader
  npm install --save-dev rimraf
  npm install --save-dev cross-env
- npm install --save-dev svg-loader
+ npm install --save-dev file-loader
 ```
 
 # Build a release
